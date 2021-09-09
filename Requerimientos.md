@@ -19,6 +19,9 @@ Welcome to the BASKET-IMFORMATION wiki!
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
 | RQ04 |La aplicación debe tener un perfil donde el administrador del sistema tenga permiso para ingreso jugadores y datos completos y y el usuario para poder buscar los jugadores.                   |MARIA GARCIA | MATEO GONZALEZ |
 
+| Código| Descripción | Usuario Funcional | Desarrollador | 
+|-------------------------|--------------------------------|-------------------------|--------------------------------|  
+| RQ05 |La aplicación debe tener una opción de actualizar los datos de usuario                |MARIA GARCIA | MATEO GONZALEZ |
 
 ### Proyecto BASKET-IMFORMATION 
 Espacio donde se encuentran varios proyectos que visualizan las diversas opciones de conexión a Bases de datos vía JDBC.
