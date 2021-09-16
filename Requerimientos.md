@@ -4,7 +4,7 @@ Welcome to the BASKET-IMFORMATION wiki!
 
 | Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
-| RQ01 |       |MARIA GARCIA | MATEO GONZALEZ |
+| RQ01 |La aplicación debe tener una barra de búsqueda lo cual facilite la consulta del usuario    |MARIA GARCIA | MATEO GONZALEZ |
 
 | Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
@@ -23,6 +23,8 @@ Welcome to the BASKET-IMFORMATION wiki!
 | Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
 | RQ05 |La aplicación debe tener una opción de actualizar los datos personales del usuario                |MARIA GARCIA | MATEO GONZALEZ |
+
+
 
 ### Proyecto BASKET-IMFORMATION 
 Espacio donde se encuentran varios proyectos que visualizan las diversas opciones de conexión a Bases de datos vía JDBC.
