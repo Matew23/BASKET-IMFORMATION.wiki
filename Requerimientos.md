@@ -2,9 +2,6 @@ Requerimientos
 
 Welcome to the BASKET-IMFORMATION wiki!
 
-| Código| Descripción | Usuario Funcional | Desarrollador | 
-|-------------------------|--------------------------------|-------------------------|--------------------------------|  
-| RQ01 |Cualquier usuario dentro de la aplicación podrá buscar un jugador de basquetbol con los datos  Nombre que serán almacenados para poderlos consultar después.                    |MARIA GARCIA | MATEO GONZALEZ |
 
 | Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
