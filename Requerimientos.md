@@ -28,12 +28,9 @@ Welcome to the BASKET-IMFORMATION wiki!
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
 | RQ06 |El perfil de administrador tendrá la opción de actualizar los datos NBA ( mercado de transferencias de los jugadores )                |MARIA GARCIA | MATEO GONZALEZ |
 
-|
-
-
 | Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
-| RQ08 |La aplicación debe tener conexión con una base de datos                |MARIA GARCIA | MATEO GONZALEZ |
+| RQ07 |La aplicación debe tener conexión con una base de datos                |MARIA GARCIA | MATEO GONZALEZ |
 
 ### Proyecto BASKET-IMFORMATION 
 Espacio donde se encuentran varios proyectos que visualizan las diversas opciones de conexión a Bases de datos vía JDBC.
