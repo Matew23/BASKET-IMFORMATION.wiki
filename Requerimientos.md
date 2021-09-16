@@ -2,6 +2,9 @@ Requerimientos
 
 Welcome to the BASKET-IMFORMATION wiki!
 
+| Código| Descripción | Usuario Funcional | Desarrollador | 
+|-------------------------|--------------------------------|-------------------------|--------------------------------|  
+| RQ01 |       |MARIA GARCIA | MATEO GONZALEZ |
 
 | Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
