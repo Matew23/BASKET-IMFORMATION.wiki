@@ -36,5 +36,9 @@ Welcome to the BASKET-IMFORMATION wiki!
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
 | RQ08 |La aplicación se de poder deshabilitar un jugador cuando se retire             |MARIA GARCIA | MATEO GONZALEZ |
 
+| Código| Descripción | Usuario Funcional | Desarrollador | 
+|-------------------------|--------------------------------|-------------------------|--------------------------------|  
+| RQ09 |La aplicación llevara un registro del tiempo de cada jugador hasta que se retire             |MARIA GARCIA | MATEO GONZALEZ |
+
 
 
