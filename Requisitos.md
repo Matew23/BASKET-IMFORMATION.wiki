@@ -3,7 +3,7 @@ Welcome to the BASKET-IMFORMATION wiki!
 
 | No.| DESCRIPCIÓN| 
 |-|-|
-| 1 | Agregar los jugadores en orden alfabetico. |
+| 1 | Agregar los jugadores con Nombres. |
 | 2 | Agregar los jugadores con los algunos datos importantes. |
 | 3 | Llevar el registro de las estadisticas de los jugadores. |
 | 4 | Llevar el registro de las lesiones de los jugadores. |
