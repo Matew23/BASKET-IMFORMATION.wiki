@@ -34,7 +34,7 @@ Welcome to the BASKET-IMFORMATION wiki!
 
 | Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
-| RQ08 |Se debe poder                 |MARIA GARCIA | MATEO GONZALEZ |
+| RQ08 |La aplicación se de poder deshabilitar un jugador cuando se retire             |MARIA GARCIA | MATEO GONZALEZ |
 
 
 
