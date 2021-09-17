@@ -30,7 +30,7 @@ Welcome to the BASKET-IMFORMATION wiki!
 
 | Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
-| RQ07 |La aplicación debe tener conexión con una base de datos                |MARIA GARCIA | MATEO GONZALEZ |
+| RQ07 |La aplicación debe tener conexión con una base de datos                |      | MATEO GONZALEZ |
 
 | Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
