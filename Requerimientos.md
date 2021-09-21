@@ -7,9 +7,7 @@ Welcome to the BASKET-IMFORMATION wiki!
 
 
 
-| Código| Descripción | Usuario Funcional | Desarrollador | 
-|-------------------------|--------------------------------|-------------------------|--------------------------------|  
-| RQ04 |La aplicación debe tener un perfil donde el administrador del sistema tenga permiso para ingreso jugadores con Nombre, número de años, número de anotaciones y el usuario debe también tener un perfil para poder buscar los jugadores.                   |MARIA GARCIA | MATEO GONZALEZ |
+
 
 | Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
@@ -38,8 +36,8 @@ Welcome to the BASKET-IMFORMATION wiki!
 | RQ01   |La aplicación debe tener una barra de búsqueda la cual facilite la consulta de los jugadores en el perfil del  usuario.                                                                                 | MARIA GARCIA | Mateo Gonzalez |
 | RQ02   | La usuaria dentro de la aplicación podrá añadir un jugador de basquetbol con los datos  Nombre, número de años, número de anotaciones, si el jugador ya existe no hace nada .                          | MARIA GARCIA           | Mateo Gonzalez |
 | RQ03   |La usuaria dentro de la aplicación podrá consultar un jugador de basquetbol con los datos  Nombre, número de años, número de anotaciones             |                            |
-| RQ04   |La aplicación debe tener un perfil donde el administrador del sistema tenga permiso para ingreso jugadores con Nombre, número de años, número de anotaciones y el usuario debe también tener un perfil para poder buscar los jugadores.  | Administrador Empleado(n) | Kevin Jeffrey Rojas Angulo |
-| RQ05   | Notificar mediante una ventana emergente cuando uno o varios elementos del inventario, tengan existencias menores a 10 en cantidad .                                               | Administrador Empleado(n) | Kevin Jeffrey Rojas Angulo |
+| RQ04   |La aplicación debe tener un perfil donde el administrador del sistema tenga permiso para ingreso jugadores con Nombre, número de años, número de anotaciones y el usuario debe también tener un perfil para poder buscar los jugadores.  | MARIA GARCIA | Mateo Gonzalez |
+| RQ05   | La aplicación debe tener una opción de actualizar los datos personales de la usuaria.                                               | MARIA GARCIA | Mateo Gonzalez |
 | RQ06   | Botón para finalizar día, este botón finalizara el día mostrando una tabla en donde se vea cual elemento fue el mas vendido por existencias.       | Administrador Empleado(n) | Kevin Jeffrey Rojas Angulo |
 | RQ07   | Botón para salir de la aplicación.                                                                                                                 | Administrador Empleado(n) | Kevin Jeffrey Rojas Angulo |
 | RQ08   | Usuarios de la aplicación, solo existirá un único administrador capaz de crear, eliminar y editar usuarios de empleados.                           | Administrador             | Kevin Jeffrey Rojas Angulo |
