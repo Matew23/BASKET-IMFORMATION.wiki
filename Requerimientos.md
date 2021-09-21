@@ -14,13 +14,6 @@ Welcome to the BASKET-IMFORMATION wiki!
 
 
 
-
-| Código| Descripción | Usuario Funcional | Desarrollador | 
-|-------------------------|--------------------------------|-------------------------|--------------------------------|  
-| RQ09 |La aplicación llevara un registro del tiempo de cada jugador hasta que se retire             |MARIA GARCIA | MATEO GONZALEZ |
-
-
-
 | Código | Descripción                                                                                                                                        | Usuario                   | Desarrollador              |
 |--------|----------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------|----------------------------|
 | RQ01   |La aplicación debe tener una barra de búsqueda la cual facilite la consulta de los jugadores en el perfil del  usuario.                                                                                 | MARIA GARCIA | Mateo Gonzalez |
