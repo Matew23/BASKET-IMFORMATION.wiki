@@ -9,21 +9,11 @@ Welcome to the BASKET-IMFORMATION wiki!
 
 
 
-| Código| Descripción | Usuario Funcional | Desarrollador | 
-|-------------------------|--------------------------------|-------------------------|--------------------------------|  
-| RQ05 |La aplicación debe tener una opción de actualizar los datos personales de la usuaria               |MARIA GARCIA | MATEO GONZALEZ |
 
-| Código| Descripción | Usuario Funcional | Desarrollador | 
-|-------------------------|--------------------------------|-------------------------|--------------------------------|  
-| RQ06 |El perfil de administrador tendrá la opción de actualizar el club donde juagan los jugadores ( mercado de transferencias de los jugadores )                |MARIA GARCIA | MATEO GONZALEZ |
 
-| Código| Descripción | Usuario Funcional | Desarrollador | 
-|-------------------------|--------------------------------|-------------------------|--------------------------------|  
-| RQ07 |La aplicación debe tener conexión con una base de datos                |      | MATEO GONZALEZ |
 
-| Código| Descripción | Usuario Funcional | Desarrollador | 
-|-------------------------|--------------------------------|-------------------------|--------------------------------|  
-| RQ08 |La aplicación se de poder deshabilitar un jugador cuando se retire             |MARIA GARCIA | MATEO GONZALEZ |
+
+
 
 | Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
@@ -38,12 +28,7 @@ Welcome to the BASKET-IMFORMATION wiki!
 | RQ03   |La usuaria dentro de la aplicación podrá consultar un jugador de basquetbol con los datos  Nombre, número de años, número de anotaciones             |                            |
 | RQ04   |La aplicación debe tener un perfil donde el administrador del sistema tenga permiso para ingreso jugadores con Nombre, número de años, número de anotaciones y el usuario debe también tener un perfil para poder buscar los jugadores.  | MARIA GARCIA | Mateo Gonzalez |
 | RQ05   | La aplicación debe tener una opción de actualizar los datos personales de la usuaria.                                               | MARIA GARCIA | Mateo Gonzalez |
-| RQ06   | Botón para finalizar día, este botón finalizara el día mostrando una tabla en donde se vea cual elemento fue el mas vendido por existencias.       | Administrador Empleado(n) | Kevin Jeffrey Rojas Angulo |
-| RQ07   | Botón para salir de la aplicación.                                                                                                                 | Administrador Empleado(n) | Kevin Jeffrey Rojas Angulo |
-| RQ08   | Usuarios de la aplicación, solo existirá un único administrador capaz de crear, eliminar y editar usuarios de empleados.                           | Administrador             | Kevin Jeffrey Rojas Angulo |
-| RQ09   | Guardar el inventario en una base de datos tipo SQL.                                                                                               | Administrador             | Kevin Jeffrey Rojas Angulo |
-| RQ10   | Pantalla para iniciar sesión en donde solicite un usuario y una contraseña.                                                                        | Administrador Empleado(n) | Kevin Jeffrey Rojas Angulo |
-| RQ11   | Mostrar los elementos del inventario en una tabla en donde muestre 4 columnas, Identificador, Nombre, Categoría(aseo, alimentos, materiales papelería ) y cantidad.                 | Administrador Empleado(n) | Kevin Jeffrey Rojas Angulo |
-| RQ12   | Una barra de búsqueda la cual al ingresar su identificador muestre el nombre, Categoría(aseo, alimentos, materiales papelería ) y cantidad.                                         | Administrador Empleado(n) | Kevin Jeffrey Rojas Angulo |
-| RQ13   | Mostrar en una tabla las modificaciones realizadas por cada usuario esta información solo la podrá ver el administrador.                           | Administrador             | Kevin Jeffrey Rojas Angulo |
-
+| RQ06   | El perfil de administrador tendrá la opción de actualizar el club donde juagan los jugadores ( mercado de transferencias de los jugadores )                |MARIA GARCIA | MATEO GONZALEZ |
+| RQ07   | La aplicación debe tener conexión con una base de datos                |      | MATEO GONZALEZ |
+| RQ08   | La aplicación se de poder deshabilitar un jugador cuando se retire             |MARIA GARCIA | MATEO GONZALEZ |
+| RQ09   | La aplicación llevara un registro del tiempo de cada jugador hasta que se retire             |MARIA GARCIA | MATEO GONZALEZ |
