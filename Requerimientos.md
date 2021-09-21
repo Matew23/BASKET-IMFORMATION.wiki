@@ -2,13 +2,8 @@ Requerimientos
 
 Welcome to the BASKET-IMFORMATION wiki!
 
-| Código| Descripción | Usuario Funcional | Desarrollador | 
-|-------------------------|--------------------------------|-------------------------|--------------------------------|  
-| RQ01 |La aplicación debe tener una barra de búsqueda la cual facilite la consulta de los jugadores en el perfil del  usuario    |MARIA GARCIA | MATEO GONZALEZ |
 
-| Código| Descripción | Usuario Funcional | Desarrollador | 
-|-------------------------|--------------------------------|-------------------------|--------------------------------|  
-| RQ02 |La usuaria dentro de la aplicación podrá añadir un jugador de basquetbol con los datos  Nombre, número de años, número de anotaciones, si el jugador ya existe no hace nada                    |MARIA GARCIA | MATEO GONZALEZ |
+
 
 | Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
@@ -45,7 +40,7 @@ Welcome to the BASKET-IMFORMATION wiki!
 | Código | Descripción                                                                                                                                        | Usuario                   | Desarrollador              |
 |--------|----------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------|----------------------------|
 | RQ01   |La aplicación debe tener una barra de búsqueda la cual facilite la consulta de los jugadores en el perfil del  usuario.                                                                                 | MARIA GARCIA | Mateo Gonzalez |
-| RQ02   | Añadir un nuevo elemento a la lista del inventario agregando su identificador único, nombre, Categoría(aseo, alimentos, materiales papelería ) y cantidad.                          | Administrador             | Kevin Jeffrey Rojas Angulo |
+| RQ02   | La usuaria dentro de la aplicación podrá añadir un jugador de basquetbol con los datos  Nombre, número de años, número de anotaciones, si el jugador ya existe no hace nada .                          | MARIA GARCIA           | Mateo Gonzalez |
 | RQ03   | Eliminar elementos del inventario siendo únicamente el administrador el que puede realizar esto.                                                   | Administrador             |                            |
 | RQ04   | Modificar elementos del inventario siendo cantidad el único elemento modificable por los empleados y Nombre, Categoría(aseo, alimentos, materiales papelería ) y cantidad para el administrador. | Administrador Empleado(n) | Kevin Jeffrey Rojas Angulo |
 | RQ05   | Notificar mediante una ventana emergente cuando uno o varios elementos del inventario, tengan existencias menores a 10 en cantidad .                                               | Administrador Empleado(n) | Kevin Jeffrey Rojas Angulo |
