@@ -4,7 +4,7 @@ Welcome to the BASKET-IMFORMATION wiki!
 
 
 
-
+[Requerimientos Oficiales](https://github.com/Matew23/BASKET-IMFORMATION/files/7247807/Requerimeintos.pdf)
 
 
 
