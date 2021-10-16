@@ -28,5 +28,6 @@ Caso de Uso
 | Datos de salida  | Tabla con Identificador nombre, número de años, número de anotaciones    |
 | Actor            | N/A                                                           |
 | Pre Condición    | Que los jugadores estén cargados en la base de datos          |
-| Post Condición   | Se mostraran los juagdores de la base de datos |
+| Post Condición   | Se mostraran los jugadores de la base de datos |
+
 
