@@ -7,7 +7,7 @@ Caso de Uso
 | [CU04](https://github.com/k3v1n200101/Gesti-n-de-inventario-de-tiendas-de-barrio./wiki/Casos-de-uso#cu04)        | Editar  jugadores en la lista jugadores                                                                      | Alto      |
 | [CU05](https://github.com/k3v1n200101/Gesti-n-de-inventario-de-tiendas-de-barrio./wiki/Casos-de-uso#cu05)        | Borrar jugadores en la lista jugadores                                                             | Alto      |
 | [CU06](https://github.com/k3v1n200101/Gesti-n-de-inventario-de-tiendas-de-barrio./wiki/Casos-de-uso#cu09)        | Advertir cuando se desea añadir un jugador y este ya excita con el mensaje "Jugador Existente"                                                | bajo      |
-## Tablas Caso de uso.
+## Tablas Caso de Uso.
 ### CU01
 | Campo                      | Información                                                     |
 |----------------------------|-----------------------------------------------------------------|
