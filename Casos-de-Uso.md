@@ -30,4 +30,14 @@ Caso de Uso
 | Pre Condición    | Que los jugadores estén cargados en la base de datos          |
 | Post Condición   | Se mostraran los jugadores de la base de datos |
 
+### CU03
+| Campo            | Información                                |
+|------------------|--------------------------------------------|
+| Autor            | Mateo González                 |
+| Nombre           | Añadir jugadores nuevos en la lista jugadores          |
+| Datos de entrada | nombre, número de años, número de anotaciones en la base de datos                           |
+| Datos de salida  | un nuevo jugador en la lista         |
+| Actor            | Administrador                              |
+| Pre Condición    | Que el elemento no este                    |
+| Post Condición   | Se creo un nuevo añade un nuevo jugador  |
 
