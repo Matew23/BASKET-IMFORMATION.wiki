@@ -47,5 +47,92 @@ Caso de Uso
 | Datos de salida  | un nuevo jugador en la lista         |
 | Actor            | Administrador                              |
 | Pre Condición    | Que el elemento no este                    |
+| Post Condición   | Se  añade un nuevo jugador  |
+
+### CU04
+| Campo            | Información                                |
+|------------------|--------------------------------------------|
+| Autor            | Mateo González                 |
+| Nombre           | Añadir jugadores nuevos en la lista jugadores          |
+| Datos de entrada | nombre, número de años, número de anotaciones en la base de datos                           |
+| Datos de salida  | un nuevo jugador en la lista         |
+| Actor            | Administrador                              |
+| Pre Condición    | Que el elemento no este                    |
 | Post Condición   | Se creo un nuevo añade un nuevo jugador  |
 
+### CU05
+| Campo            | Información                                |
+|------------------|--------------------------------------------|
+| Autor            | Mateo González                 |
+| Nombre           | Añadir jugadores nuevos en la lista jugadores          |
+| Datos de entrada | nombre, número de años, número de anotaciones en la base de datos                           |
+| Datos de salida  | un nuevo jugador en la lista         |
+| Actor            | Administrador                              |
+| Pre Condición    | Que el elemento no este                    |
+| Post Condición   | Se creo un nuevo añade un nuevo jugador  |
+
+### CU06
+| Campo            | Información                                |
+|------------------|--------------------------------------------|
+| Autor            | Mateo González                 |
+| Nombre           | Añadir jugadores nuevos en la lista jugadores          |
+| Datos de entrada | nombre, número de años, número de anotaciones en la base de datos                           |
+| Datos de salida  | un nuevo jugador en la lista         |
+| Actor            | Administrador                              |
+| Pre Condición    | Que el elemento no este                    |
+| Post Condición   | Se creo un nuevo añade un nuevo jugador  |
+
+### CU07
+| Campo            | Información                                |
+|------------------|--------------------------------------------|
+| Autor            | Mateo González                 |
+| Nombre           | Añadir jugadores nuevos en la lista jugadores          |
+| Datos de entrada | nombre, número de años, número de anotaciones en la base de datos                           |
+| Datos de salida  | un nuevo jugador en la lista         |
+| Actor            | Administrador                              |
+| Pre Condición    | Que el elemento no este                    |
+| Post Condición   | Se creo un nuevo añade un nuevo jugador  |
+
+### CU07
+| Campo            | Información                                |
+|------------------|--------------------------------------------|
+| Autor            | Mateo González                 |
+| Nombre           | Añadir jugadores nuevos en la lista jugadores          |
+| Datos de entrada | nombre, número de años, número de anotaciones en la base de datos                           |
+| Datos de salida  | un nuevo jugador en la lista         |
+| Actor            | Administrador                              |
+| Pre Condición    | Que el elemento no este                    |
+| Post Condición   | Se creo un nuevo añade un nuevo jugador  |
+
+### CU08
+| Campo            | Información                                |
+|------------------|--------------------------------------------|
+| Autor            | Mateo González                 |
+| Nombre           | Añadir jugadores nuevos en la lista jugadores          |
+| Datos de entrada | nombre, número de años, número de anotaciones en la base de datos                           |
+| Datos de salida  | un nuevo jugador en la lista         |
+| Actor            | Administrador                              |
+| Pre Condición    | Que el elemento no este                    |
+| Post Condición   | Se creo un nuevo añade un nuevo jugador  |
+
+### CU09
+| Campo            | Información                                |
+|------------------|--------------------------------------------|
+| Autor            | Mateo González                 |
+| Nombre           | Añadir jugadores nuevos en la lista jugadores          |
+| Datos de entrada | nombre, número de años, número de anotaciones en la base de datos                           |
+| Datos de salida  | un nuevo jugador en la lista         |
+| Actor            | Administrador                              |
+| Pre Condición    | Que el elemento no este                    |
+| Post Condición   | Se creo un nuevo añade un nuevo jugador  |
+
+### CU10
+| Campo            | Información                                |
+|------------------|--------------------------------------------|
+| Autor            | Mateo González                 |
+| Nombre           | Añadir jugadores nuevos en la lista jugadores          |
+| Datos de entrada | nombre, número de años, número de anotaciones en la base de datos                           |
+| Datos de salida  | un nuevo jugador en la lista         |
+| Actor            | Administrador                              |
+| Pre Condición    | Que el elemento no este                    |
+| Post Condición   | Se creo un nuevo añade un nuevo jugador  |
