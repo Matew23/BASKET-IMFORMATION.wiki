@@ -8,7 +8,7 @@ Caso de Uso
 | [CU05](https://github.com/Matew23/BASKET-IMFORMATION/wiki/Casos-de-Uso#cu05)        | Deshabilitar jugadores en la lista jugadores                                                             | Alto      |
 | [CU06](https://github.com/Matew23/BASKET-IMFORMATION/wiki/Casos-de-Uso#cu06)        | Advertir cuando se desea añadir un jugador y este ya excita con el mensaje "Jugador Existente"                                                | bajo      |
 | [CU07](https://github.com/Matew23/BASKET-IMFORMATION/wiki/Casos-de-Uso#cu07)        | Poder hacer cambios de jugadores de un club a otro                                                | Alto      |
-| [CU09](https://github.com/Matew23/BASKET-IMFORMATION/wiki/Casos-de-Uso#cu09)        |La aplicación debe tener una barra de búsqueda para encontrar el jugador por medio del nombre.                                                | Alto      |	
+| [CU08](https://github.com/Matew23/BASKET-IMFORMATION/wiki/Casos-de-Uso#cu09)        |La aplicación debe tener una barra de búsqueda para encontrar el jugador por medio del nombre.                                                | Alto      |	
 
 
 
@@ -99,7 +99,7 @@ Caso de Uso
 | Post Condición   | Que el jugador llegue a nuevo un club   |
 | Mockup                     |   [![image.png](https://i.postimg.cc/HLy6VbQw/image.png)](https://postimg.cc/7Cq3RGth)             |
 
-### CU09
+### CU08
 | Campo            | Información                                |
 |------------------|--------------------------------------------|
 | Autor            | Mateo González                 |
@@ -109,7 +109,7 @@ Caso de Uso
 | Actor            | Administrador                              |
 | Pre Condición    | Que el jugador este en la lista de jugadores|
 | Post Condición   | se encuentra el jugador  |
-| Mockup                     |                |
+| Mockup                     |  [![image.png](https://i.postimg.cc/qqRnCd9P/image.png)](https://postimg.cc/qhPg9WBw)              |
 
 ## Diagramas de Caso de Uso
 ![Untitled Diagram drawio (1)](https://user-images.githubusercontent.com/90293549/138192906-8b705852-bf81-44d3-a491-f790903114f2.png)
