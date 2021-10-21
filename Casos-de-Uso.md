@@ -2,7 +2,7 @@ Caso de Uso
 | Caso de uso | Descripción Corta                                                                                     | Prioridad |
 |-------------|--------------------------------------------------------------------------------------------------|-----------|
 | [CU01](https://github.com/Matew23/BASKET-IMFORMATION/wiki/Casos-de-Uso#cu01)        | Confirmar el ingreso de usuarios                                    | Media     |
-| [CU02](https://github.com/Matew23/BASKET-IMFORMATION/wiki/Casos-de-Uso#cu02)        | Mostrar los jugadores: nombre, número de años, número de anotaciones en la base de datos| Alto     |
+| [CU02](https://github.com/Matew23/BASKET-IMFORMATION/wiki/Casos-de-Uso#cu02)        | Mostrar club : nombre de juagdores, número de años en el club, número de anotaciones en la base de datos| Alto     |
 | [CU03](https://github.com/Matew23/BASKET-IMFORMATION/wiki/Casos-de-Uso#cu03)        | Añadir jugadores nuevos en la lista jugadores                                                           | Alto      |
 | [CU04](https://github.com/Matew23/BASKET-IMFORMATION/wiki/Casos-de-Uso#cu04)        | Editar  jugadores en la lista jugadores                                                                      | Alto      |
 | [CU05](https://github.com/Matew23/BASKET-IMFORMATION/wiki/Casos-de-Uso#cu05)        | Deshabilitar jugadores en la lista jugadores                                                             | Alto      |
@@ -32,7 +32,7 @@ Caso de Uso
 | Campo            | Información                                                   |
 |------------------|---------------------------------------------------------------|
 | Autor            | Mateo González                                  |
-| Nombre           | Mostrar los jugadores                              |
+| Nombre           | Mostrar los jugadores de club                             |
 | Datos de entrada | N/A                                                           |
 | Datos de salida  | Tabla con Identificador nombre, número de años, número de anotaciones    |
 | Actor            | N/A                                                           |
