@@ -38,6 +38,7 @@ Caso de Uso
 | Actor            | N/A                                                           |
 | Pre Condición    | Que los jugadores estén cargados en la base de datos          |
 | Post Condición   | Se mostraran los jugadores de la base de datos |
+| Mockup                     |                                            |
 
 ### CU03
 | Campo            | Información                                |
@@ -49,6 +50,7 @@ Caso de Uso
 | Actor            | Administrador                              |
 | Pre Condición    | Que el elemento no este                    |
 | Post Condición   | Se  añade un nuevo jugador  |
+| Mockup                     |                |
 
 ### CU04
 | Campo            | Información                                |
@@ -60,6 +62,7 @@ Caso de Uso
 | Actor            | Administrador                              |
 | Pre Condición    | Que el jugador este en la lista                |
 | Post Condición   | Se edito el jugador  |
+| Mockup                     |                |
 
 ### CU05
 | Campo            | Información                                |
@@ -71,6 +74,7 @@ Caso de Uso
 | Actor            | Administrador                              |
 | Pre Condición    | Que el jugador este                       |
 | Post Condición   | Se creo un nuevo añade un nuevo jugador  |
+| Mockup                     |                |
 
 ### CU06
 | Campo            | Información                                |
@@ -82,6 +86,7 @@ Caso de Uso
 | Actor            | Administrador                              |
 | Pre Condición    | Que el elemento no este                    |
 | Post Condición   | Se creo un nuevo añade un nuevo jugador  |
+| Mockup                     |                |
 
 ### CU07
 | Campo            | Información                                |
@@ -93,6 +98,7 @@ Caso de Uso
 | Actor            | Administrador                              |
 | Pre Condición    | Que el jugador estuviera en un club                                                                                                   
 | Post Condición   | Que el jugador llegue a nuevo un club   |
+| Mockup                     |                |
 
 ### CU08
 | Campo            | Información                                |
@@ -104,7 +110,7 @@ Caso de Uso
 | Actor            | Administrador                              |
 | Pre Condición    | Que el jugador este disponible                    |
 | Post Condición   | Se registro el tiempo del jugador  |
-
+| Mockup                     |                |
 
 ### CU09
 | Campo            | Información                                |
@@ -116,6 +122,7 @@ Caso de Uso
 | Actor            | Administrador                              |
 | Pre Condición    | Que el jugador este en la lista de jugadores|
 | Post Condición   | se encuentra el jugador  |
+| Mockup                     |                |
 
 ## Diagramas de Caso de Uso
 ![Untitled Diagram drawio (1)](https://user-images.githubusercontent.com/90293549/138192906-8b705852-bf81-44d3-a491-f790903114f2.png)
