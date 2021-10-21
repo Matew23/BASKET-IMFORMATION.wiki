@@ -86,7 +86,7 @@ Caso de Uso
 | Actor            | Administrador                              |
 | Pre Condición    | Que el elemento no este                    |
 | Post Condición   | Se creo un nuevo añade un nuevo jugador  |
-| Mockup                     |                |
+| Mockup                     |   [![image.png](https://i.postimg.cc/DZHt47ND/image.png)](https://postimg.cc/2bdHPNrF)             |
 
 ### CU07
 | Campo            | Información                                |
