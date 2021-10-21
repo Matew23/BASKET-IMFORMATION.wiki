@@ -25,6 +25,8 @@ Caso de Uso
 | Actor                      | Usuarios                                    |
 | Pre Condición              | N/A                                                             |
 | Post Condición             | Si es correcta la información ingresara a la pantalla principal |
+| Mockup                     | [![image.png](https://i.postimg.cc/mZmvZCf6/image.png)](https://postimg.cc/QVW40BMp) |
+
 
 ### CU02
 | Campo            | Información                                                   |
