@@ -9,7 +9,6 @@ Caso de Uso
 | [CU06](https://github.com/Matew23/BASKET-IMFORMATION/wiki/Casos-de-Uso#cu06)        | Advertir cuando se desea añadir un jugador y este ya excita con el mensaje "Jugador Existente"                                                | bajo      |
 | [CU07](https://github.com/Matew23/BASKET-IMFORMATION/wiki/Casos-de-Uso#cu07)        | Poder hacer cambios de jugadores de un club a otro                                                | Alto      |
 | [CU08](https://github.com/k3v1n200101/Gesti-n-de-inventario-de-tiendas-de-barrio./wiki/Casos-de-uso#cu09)        |Registrar el tiempo  que dura en el cada jugador en un club                                                | Alto      |
-| [CU09](https://github.com/k3v1n200101/Gesti-n-de-inventario-de-tiendas-de-barrio./wiki/Casos-de-uso#cu09)        |La aplicación debe tener una barra de búsqueda para encontrar el jugador por medio del nombre.                                                | Alto      |
 | [CU10](https://github.com/k3v1n200101/Gesti-n-de-inventario-de-tiendas-de-barrio./wiki/Casos-de-uso#cu09)        |La aplicación debe tener una barra de búsqueda para encontrar el jugador por medio del nombre.                                                | Alto      |	
 
 
@@ -53,31 +52,31 @@ Caso de Uso
 | Campo            | Información                                |
 |------------------|--------------------------------------------|
 | Autor            | Mateo González                 |
-| Nombre           | Añadir jugadores nuevos en la lista jugadores          |
+| Nombre           | Editar  jugadores en la lista jugadores        |
 | Datos de entrada | nombre, número de años, número de anotaciones en la base de datos                           |
-| Datos de salida  | un nuevo jugador en la lista         |
+| Datos de salida  | Datos modificados        |
 | Actor            | Administrador                              |
-| Pre Condición    | Que el elemento no este                    |
-| Post Condición   | Se creo un nuevo añade un nuevo jugador  |
+| Pre Condición    | Que el jugador este en la lista                |
+| Post Condición   | Se edito el jugador  |
 
 ### CU05
 | Campo            | Información                                |
 |------------------|--------------------------------------------|
 | Autor            | Mateo González                 |
-| Nombre           | Añadir jugadores nuevos en la lista jugadores          |
+| Nombre           | Deshabilitar jugadores en la lista jugadores          |
 | Datos de entrada | nombre, número de años, número de anotaciones en la base de datos                           |
-| Datos de salida  | un nuevo jugador en la lista         |
+| Datos de salida  |          |
 | Actor            | Administrador                              |
-| Pre Condición    | Que el elemento no este                    |
+| Pre Condición    | Que el jugador este                       |
 | Post Condición   | Se creo un nuevo añade un nuevo jugador  |
 
 ### CU06
 | Campo            | Información                                |
 |------------------|--------------------------------------------|
 | Autor            | Mateo González                 |
-| Nombre           | Añadir jugadores nuevos en la lista jugadores          |
+| Nombre           | Advertir cuando se desea añadir un jugador y este ya excita con el mensaje "Jugador Existente"          |
 | Datos de entrada | nombre, número de años, número de anotaciones en la base de datos                           |
-| Datos de salida  | un nuevo jugador en la lista         |
+| Datos de salida  | Se añade jugador         |
 | Actor            | Administrador                              |
 | Pre Condición    | Que el elemento no este                    |
 | Post Condición   | Se creo un nuevo añade un nuevo jugador  |
@@ -86,34 +85,23 @@ Caso de Uso
 | Campo            | Información                                |
 |------------------|--------------------------------------------|
 | Autor            | Mateo González                 |
-| Nombre           | Añadir jugadores nuevos en la lista jugadores          |
+| Nombre           | Poder hacer cambios de jugadores de un club a otro        |
 | Datos de entrada | nombre, número de años, número de anotaciones en la base de datos                           |
-| Datos de salida  | un nuevo jugador en la lista         |
+| Datos de salida  | jugador cambia de club         |
 | Actor            | Administrador                              |
-| Pre Condición    | Que el elemento no este                    |
-| Post Condición   | Se creo un nuevo añade un nuevo jugador  |
-
-### CU07
-| Campo            | Información                                |
-|------------------|--------------------------------------------|
-| Autor            | Mateo González                 |
-| Nombre           | Añadir jugadores nuevos en la lista jugadores          |
-| Datos de entrada | nombre, número de años, número de anotaciones en la base de datos                           |
-| Datos de salida  | un nuevo jugador en la lista         |
-| Actor            | Administrador                              |
-| Pre Condición    | Que el elemento no este                    |
-| Post Condición   | Se creo un nuevo añade un nuevo jugador  |
+| Pre Condición    | Que el jugador estuviera en un club                                                                                                   
+| Post Condición   | Que el jugador llegue a nuevo un club   |
 
 ### CU08
 | Campo            | Información                                |
 |------------------|--------------------------------------------|
 | Autor            | Mateo González                 |
-| Nombre           | Añadir jugadores nuevos en la lista jugadores          |
-| Datos de entrada | nombre, número de años, número de anotaciones en la base de datos                           |
-| Datos de salida  | un nuevo jugador en la lista         |
+| Nombre           | Registrar el tiempo  que dura en el cada jugador en un club          |
+| Datos de entrada | Tiempo de meses o años duración del club                           |
+| Datos de salida  | N/A         |
 | Actor            | Administrador                              |
-| Pre Condición    | Que el elemento no este                    |
-| Post Condición   | Se creo un nuevo añade un nuevo jugador  |
+| Pre Condición    | Que el jugador este disponible                    |
+| Post Condición   | Se registro el tiempo del jugador  |
 
 ### CU09
 | Campo            | Información                                |
@@ -130,9 +118,10 @@ Caso de Uso
 | Campo            | Información                                |
 |------------------|--------------------------------------------|
 | Autor            | Mateo González                 |
-| Nombre           | Añadir jugadores nuevos en la lista jugadores          |
-| Datos de entrada | nombre, número de años, número de anotaciones en la base de datos                           |
-| Datos de salida  | un nuevo jugador en la lista         |
+| Nombre           | La aplicación debe tener una barra de búsqueda para encontrar el jugador por medio del nombre.|          |
+| Datos de entrada | nombre                           |
+| Datos de salida  | Busca al jugador          |
 | Actor            | Administrador                              |
-| Pre Condición    | Que el elemento no este                    |
-| Post Condición   | Se creo un nuevo añade un nuevo jugador  |
+| Pre Condición    | Que el jugador este en la lista de jugadores|
+| Post Condición   | se encuentra el jugador  |
+
