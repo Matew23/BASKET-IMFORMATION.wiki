@@ -105,7 +105,7 @@ Caso de Uso
 
 
 
-### CU9
+### CU09
 | Campo            | Información                                |
 |------------------|--------------------------------------------|
 | Autor            | Mateo González                 |
