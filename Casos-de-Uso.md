@@ -38,7 +38,7 @@ Caso de Uso
 | Actor            | N/A                                                           |
 | Pre Condición    | Que los jugadores estén cargados en la base de datos          |
 | Post Condición   | Se mostraran los jugadores de la base de datos |
-| Mockup                     |                                            |
+| Mockup           | [![image.png](https://i.postimg.cc/8PcMxJSS/image.png)](https://postimg.cc/JGwskh06) |                                          |
 
 ### CU03
 | Campo            | Información                                |
