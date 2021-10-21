@@ -116,3 +116,4 @@ Caso de Uso
 | Pre Condición    | Que el jugador este en la lista de jugadores|
 | Post Condición   | se encuentra el jugador  |
 
+## Diagramas de Caso de Uso
