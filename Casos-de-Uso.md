@@ -8,8 +8,8 @@ Caso de Uso
 | [CU05](https://github.com/Matew23/BASKET-IMFORMATION/wiki/Casos-de-Uso#cu05)        | Deshabilitar jugadores en la lista jugadores                                                             | Alto      |
 | [CU06](https://github.com/Matew23/BASKET-IMFORMATION/wiki/Casos-de-Uso#cu06)        | Advertir cuando se desea añadir un jugador y este ya excita con el mensaje "Jugador Existente"                                                | bajo      |
 | [CU07](https://github.com/Matew23/BASKET-IMFORMATION/wiki/Casos-de-Uso#cu07)        | Poder hacer cambios de jugadores de un club a otro                                                | Alto      |
-| [CU08](https://github.com/k3v1n200101/Gesti-n-de-inventario-de-tiendas-de-barrio./wiki/Casos-de-uso#cu09)        |Registrar el tiempo  que dura en el cada jugador en un club                                                | Alto      |
-| [CU09](https://github.com/k3v1n200101/Gesti-n-de-inventario-de-tiendas-de-barrio./wiki/Casos-de-uso#cu09)        |La aplicación debe tener una barra de búsqueda para encontrar el jugador por medio del nombre.                                                | Alto      |	
+| [CU08](https://github.com/Matew23/BASKET-IMFORMATION/wiki/Casos-de-Uso#cu08)        |Registrar el tiempo  que dura en el cada jugador en un club                                                | Alto      |
+| [CU09](https://github.com/Matew23/BASKET-IMFORMATION/wiki/Casos-de-Uso#cu09)        |La aplicación debe tener una barra de búsqueda para encontrar el jugador por medio del nombre.                                                | Alto      |	
 
 
 
