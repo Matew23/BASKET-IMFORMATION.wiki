@@ -9,7 +9,7 @@ Caso de Uso
 | [CU06](https://github.com/Matew23/BASKET-IMFORMATION/wiki/Casos-de-Uso#cu06)        | Advertir cuando se desea añadir un jugador y este ya excita con el mensaje "Jugador Existente"                                                | bajo      |
 | [CU07](https://github.com/Matew23/BASKET-IMFORMATION/wiki/Casos-de-Uso#cu07)        | Poder hacer cambios de jugadores de un club a otro                                                | Alto      |
 | [CU08](https://github.com/k3v1n200101/Gesti-n-de-inventario-de-tiendas-de-barrio./wiki/Casos-de-uso#cu09)        |Registrar el tiempo  que dura en el cada jugador en un club                                                | Alto      |
-| [CU10](https://github.com/k3v1n200101/Gesti-n-de-inventario-de-tiendas-de-barrio./wiki/Casos-de-uso#cu09)        |La aplicación debe tener una barra de búsqueda para encontrar el jugador por medio del nombre.                                                | Alto      |	
+| [CU9](https://github.com/k3v1n200101/Gesti-n-de-inventario-de-tiendas-de-barrio./wiki/Casos-de-uso#cu09)        |La aplicación debe tener una barra de búsqueda para encontrar el jugador por medio del nombre.                                                | Alto      |	
 
 
 
@@ -103,18 +103,9 @@ Caso de Uso
 | Pre Condición    | Que el jugador este disponible                    |
 | Post Condición   | Se registro el tiempo del jugador  |
 
-### CU09
-| Campo            | Información                                |
-|------------------|--------------------------------------------|
-| Autor            | Mateo González                 |
-| Nombre           | Añadir jugadores nuevos en la lista jugadores          |
-| Datos de entrada | nombre, número de años, número de anotaciones en la base de datos                           |
-| Datos de salida  | un nuevo jugador en la lista         |
-| Actor            | Administrador                              |
-| Pre Condición    | Que el elemento no este                    |
-| Post Condición   | Se creo un nuevo añade un nuevo jugador  |
 
-### CU10
+
+### CU9
 | Campo            | Información                                |
 |------------------|--------------------------------------------|
 | Autor            | Mateo González                 |
