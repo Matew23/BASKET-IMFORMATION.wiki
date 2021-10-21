@@ -34,7 +34,7 @@ Caso de Uso
 | Autor            | Mateo González                                  |
 | Nombre           | Mostrar los jugadores de club                             |
 | Datos de entrada | N/A                                                           |
-| Datos de salida  | Tabla con Identificador nombre, número de años, número de anotaciones    |
+| Datos de salida  | Tabla con nombre, altura, edad, año desde que esta en el club , número de anotaciones, numero de camiseta en la base de datos     
 | Actor            | N/A                                                           |
 | Pre Condición    | Que los jugadores estén cargados en la base de datos          |
 | Post Condición   | Se mostraran los jugadores de la base de datos |
@@ -45,7 +45,7 @@ Caso de Uso
 |------------------|--------------------------------------------|
 | Autor            | Mateo González                 |
 | Nombre           | Añadir jugadores nuevos en la lista jugadores          |
-| Datos de entrada | nombre, número de años, número de anotaciones en la base de datos                           |
+| Datos de entrada | nombre, altura, edad, año desde que esta en el club , número de anotaciones, numero de camiseta en la base de datos                            |
 | Datos de salida  | un nuevo jugador en la lista         |
 | Actor            | Administrador                              |
 | Pre Condición    | Que el elemento no este                    |
@@ -57,7 +57,7 @@ Caso de Uso
 |------------------|--------------------------------------------|
 | Autor            | Mateo González                 |
 | Nombre           | Editar  jugadores en la lista jugadores        |
-| Datos de entrada | nombre, número de años, número de anotaciones en la base de datos                           |
+| Datos de entrada | nombre, altura, edad, año desde que esta en el club , número de anotaciones, numero de camiseta en la base de datos                           |
 | Datos de salida  | Datos modificados        |
 | Actor            | Administrador                              |
 | Pre Condición    | Que el jugador este en la lista                |
@@ -69,7 +69,7 @@ Caso de Uso
 |------------------|--------------------------------------------|
 | Autor            | Mateo González                 |
 | Nombre           | Deshabilitar jugadores en la lista jugadores          |
-| Datos de entrada | nombre, número de años, número de anotaciones en la base de datos                           |
+| Datos de entrada | nombre, altura, edad, año desde que esta en el club , número de anotaciones, numero de camiseta en la base de datos                         
 | Datos de salida  |          |
 | Actor            | Administrador                              |
 | Pre Condición    | Que el jugador este                       |
@@ -81,7 +81,7 @@ Caso de Uso
 |------------------|--------------------------------------------|
 | Autor            | Mateo González                 |
 | Nombre           | Advertir cuando se desea añadir un jugador y este ya excita con el mensaje "Jugador Existente"          |
-| Datos de entrada | nombre, número de años, número de anotaciones en la base de datos                           |
+| Datos de entrada | nnombre, altura, edad, año desde que esta en el club , número de anotaciones, numero de camiseta en la base de datos                            
 | Datos de salida  | Se añade jugador         |
 | Actor            | Administrador                              |
 | Pre Condición    | Que el elemento no este                    |
