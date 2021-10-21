@@ -50,7 +50,7 @@ Caso de Uso
 | Actor            | Administrador                              |
 | Pre Condición    | Que el elemento no este                    |
 | Post Condición   | Se  añade un nuevo jugador  |
-| Mockup                     |       [![image.png](https://i.postimg.cc/k55hYNcd/image.png)](https://postimg.cc/CRWNzqXv)         |
+| Mockup                     |  [![image.png](https://i.postimg.cc/RCGJ4c1Y/image.png)](https://postimg.cc/MXMpYfF0)     |
 
 ### CU04
 | Campo            | Información                                |
