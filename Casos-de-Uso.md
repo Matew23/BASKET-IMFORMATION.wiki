@@ -104,7 +104,6 @@ Caso de Uso
 | Post Condición   | Se registro el tiempo del jugador  |
 
 
-
 ### CU09
 | Campo            | Información                                |
 |------------------|--------------------------------------------|
@@ -117,3 +116,4 @@ Caso de Uso
 | Post Condición   | se encuentra el jugador  |
 
 ## Diagramas de Caso de Uso
+![Untitled Diagram drawio (1)](https://user-images.githubusercontent.com/90293549/138192906-8b705852-bf81-44d3-a491-f790903114f2.png)
