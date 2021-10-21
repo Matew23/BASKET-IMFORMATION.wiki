@@ -62,7 +62,7 @@ Caso de Uso
 | Actor            | Administrador                              |
 | Pre Condición    | Que el jugador este en la lista                |
 | Post Condición   | Se edito el jugador  |
-| Mockup           |   [![image.png](https://i.postimg.cc/RCGJ4c1Y/image.png)](https://postimg.cc/MXMpYfF0)             |
+| Mockup           |  [![image.png](https://i.postimg.cc/C5TxhxPm/image.png)](https://postimg.cc/phCHkRtF)           |
 
 ### CU05
 | Campo            | Información                                |
