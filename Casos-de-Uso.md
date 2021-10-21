@@ -8,7 +8,6 @@ Caso de Uso
 | [CU05](https://github.com/Matew23/BASKET-IMFORMATION/wiki/Casos-de-Uso#cu05)        | Deshabilitar jugadores en la lista jugadores                                                             | Alto      |
 | [CU06](https://github.com/Matew23/BASKET-IMFORMATION/wiki/Casos-de-Uso#cu06)        | Advertir cuando se desea añadir un jugador y este ya excita con el mensaje "Jugador Existente"                                                | bajo      |
 | [CU07](https://github.com/Matew23/BASKET-IMFORMATION/wiki/Casos-de-Uso#cu07)        | Poder hacer cambios de jugadores de un club a otro                                                | Alto      |
-| [CU08](https://github.com/Matew23/BASKET-IMFORMATION/wiki/Casos-de-Uso#cu08)        |Registrar el tiempo  que dura en el cada jugador en un club                                                | Alto      |
 | [CU09](https://github.com/Matew23/BASKET-IMFORMATION/wiki/Casos-de-Uso#cu09)        |La aplicación debe tener una barra de búsqueda para encontrar el jugador por medio del nombre.                                                | Alto      |	
 
 
@@ -98,19 +97,7 @@ Caso de Uso
 | Actor            | Administrador                              |
 | Pre Condición    | Que el jugador estuviera en un club                                                                                                   
 | Post Condición   | Que el jugador llegue a nuevo un club   |
-| Mockup                     |                |
-
-### CU08
-| Campo            | Información                                |
-|------------------|--------------------------------------------|
-| Autor            | Mateo González                 |
-| Nombre           | Registrar el tiempo  que dura en el cada jugador en un club          |
-| Datos de entrada | Tiempo de meses o años duración del club                           |
-| Datos de salida  | N/A         |
-| Actor            | Administrador                              |
-| Pre Condición    | Que el jugador este disponible                    |
-| Post Condición   | Se registro el tiempo del jugador  |
-| Mockup                     |                |
+| Mockup                     |   [![image.png](https://i.postimg.cc/HLy6VbQw/image.png)](https://postimg.cc/7Cq3RGth)             |
 
 ### CU09
 | Campo            | Información                                |
