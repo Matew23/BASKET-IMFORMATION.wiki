@@ -11,7 +11,7 @@
 * [Modelo Conceptual](https://github.com/Matew23/BASKET-IMFORMATION/wiki/Modelo-Conceptual)
 * [Diagrama de clases](Diagrama_De_Clases)
 * [Plan de pruebas](Plan_De_Pruebas)
-* [Modelo persistencia](Modelo Persistencia)
+* [Modelo persistencia](Modelo-Persistencia)
 * [Mapa de navegación](Mapa_De_Navegación)
 
 #### Construcción
