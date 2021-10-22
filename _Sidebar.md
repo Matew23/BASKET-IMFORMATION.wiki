@@ -1,4 +1,4 @@
-## BASKET-IMFORMATION
+## BASKET-INFORMATION
 
 
 * [Inicio](Home)
