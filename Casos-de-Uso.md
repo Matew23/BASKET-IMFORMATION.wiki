@@ -112,4 +112,4 @@ Caso de Uso
 | Mockup                     |  [![image.png](https://i.postimg.cc/qqRnCd9P/image.png)](https://postimg.cc/qhPg9WBw)              |
 
 ## Diagramas de Caso de Uso
-![Untitled Diagram drawio (1)](https://user-images.githubusercontent.com/90293549/138192906-8b705852-bf81-44d3-a491-f790903114f2.png)
+[![image.png](https://i.postimg.cc/KzZD7vjj/image.png)](https://postimg.cc/KKHTxbnh)
