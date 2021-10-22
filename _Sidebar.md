@@ -8,7 +8,7 @@
 * [Requerimientos](Requerimientos)
 
 #### Diseño
-* [Modelo Conceptual](Modelo_Conceptual)
+* [Modelo Conceptual](https://github.com/Matew23/BASKET-IMFORMATION/wiki/Modelo-Conceptual)
 * [Diagrama de clases](Diagrama_De_Clases)
 * [Plan de pruebas](Plan_De_Pruebas)
 * [Modelo persistencia](Modelo_Persistencia)
