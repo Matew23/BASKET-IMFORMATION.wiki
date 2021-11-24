@@ -4,6 +4,6 @@
 ## Definición 
 | | Elementos| 
 |-|-|
-| Tablas | Jugadores |
+| Tabla | Jugador |
 | Tipo de persistencia | Base de datos |
-| Motor | PostgreSQL |
+| Motor | MySQL Workbench |
