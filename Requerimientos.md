@@ -18,7 +18,7 @@ Welcome to the BASKET-IMFORMATION wiki!
 |--------|----------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------|----------------------------|
 | RQ01   |El usuario dentro de la aplicación podrá agregar un jugador de basquetbol con los datos  Nombre, número de años, número de anotaciones             |    MARIA GARCIA    |         MATEO GONZALEZ                   |
 | RQ02   |La aplicación debe tener un registro de usuarios con datos de nombre completo, usuario, contraseña | MARIA GARCIA | Mateo González |
-| RQ05   | La aplicación debe tener una opción de actualizar los datos personales de la usuaria como nombre y numero telefónico.                                               | MARIA GARCIA | Mateo González |
-| RQ06   | El perfil de administrador tendrá la opción de actualizar el club donde juagan los jugadores ( mercado de transferencias de los jugadores )                |MARIA GARCIA | MATEO GONZALEZ |
-| RQ07   | La aplicación se de poder deshabilitar un jugador cuando se retire             |MARIA GARCIA | MATEO GONZALEZ |
-| RQ08   | La aplicación llevara un registro del tiempo de cada jugador hasta que se retire             |MARIA GARCIA | MATEO GONZALEZ |
+| RQ03   | La aplicación debe tener una opción de agregar los jugadores con los datos  nombré, altura, año desde que inicio en NBA , año desde que finalizo en NBA, número de anotaciones, numero de camiseta, club, estado del jugador                                               | MARIA GARCIA | Mateo González |
+| RQ04   | La aplicación se de poder mostrar los jugadores en un tabla             |MARIA GARCIA | MATEO GONZALEZ |
+| RQ05   | La aplicación se de poder eliminar  un jugador cuando se desee            |MARIA GARCIA | MATEO GONZALEZ |
+| RQ06   | La aplicación se de poder editar los datos de los jugadores cuando se desee            |MARIA GARCIA | MATEO GONZALEZ |
