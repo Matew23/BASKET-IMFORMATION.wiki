@@ -30,9 +30,9 @@ Caso de Uso
 | Campo            | Información                                                   |
 |------------------|---------------------------------------------------------------|
 | Autor            | Mateo González                                  |
-| Nombre           | Mostrar los jugadores de club                             |
+| Nombre           | Mostrar los jugadores                            |
 | Datos de entrada | N/A                                                           |
-| Datos de salida  | Tabla con nombré, altura, año desde que inicio en NBA , año desde que finalizo en NBA, número de anotaciones, numero de camiseta en la base de datos |    
+| Datos de salida  | Tabla con nombré, altura, año desde que inicio en NBA , año desde que finalizo en NBA, número de anotaciones, numero de camiseta, club, estado del jugador en la base de datos |    
 | Actor            | N/A                                                           |
 | Pre Condición    | Que los jugadores estén cargados en la base de datos          |
 | Post Condición   | Se mostraran los jugadores de la base de datos |
@@ -43,9 +43,9 @@ Caso de Uso
 |------------------|--------------------------------------------|
 | Autor            | Mateo González                 |
 | Nombre           | Añadir jugadores nuevos en la lista jugadores          |
-| Datos de entrada | nombré, altura, año desde que inicio en NBA , año desde que finalizo en NBA, número de anotaciones, numero de camiseta en la base de datos  |                          
+| Datos de entrada | nombré, altura, año desde que inicio en NBA , año desde que finalizo en NBA, número de anotaciones, numero de camiseta, club, estado del jugador  |                          
 | Datos de salida  | un nuevo jugador en la lista         |
-| Actor            | Administrador                              |
+| Actor            |usuario                             |
 | Pre Condición    | Que el elemento no este                    |
 | Post Condición   | Se  añade un nuevo jugador  |
 | Mockup           | [![image.png](https://i.postimg.cc/k58njtvw/image.png)](https://postimg.cc/f3znyyF0)      |
