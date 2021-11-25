@@ -2,7 +2,6 @@ Caso de Uso
 | Caso de uso | Descripción Corta                                                                                     | Prioridad |
 |-------------|--------------------------------------------------------------------------------------------------|-----------|
 | [CU01](https://github.com/Matew23/BASKET-IMFORMATION/wiki/Casos-de-Uso#cu01)        | Confirmar el ingreso de usuarios                                    | Media     |
-
 | [CU02](https://github.com/Matew23/BASKET-IMFORMATION/wiki/Casos-de-Uso#cu09)        |La aplicación debe tener una opción de registro de los usuarios.                                                | Alto      |	
 | [CU03](https://github.com/Matew23/BASKET-IMFORMATION/wiki/Casos-de-Uso#cu02)        | Mostrar datos de  nombré, altura, año desde que inicio en NBA , año desde que finalizo en NBA, número de anotaciones, numero de camiseta, club, estado del jugador en la base de datos| Alto     |
 | [CU04](https://github.com/Matew23/BASKET-IMFORMATION/wiki/Casos-de-Uso#cu03)        | Añadir jugadores nuevos en la lista jugadores                                                           | Alto      |
@@ -19,27 +18,38 @@ Caso de Uso
 |----------------------------|-----------------------------------------------------------------|
 | Autor                      | Mateo González                                      |
 | Nombre                     | Confirmar Usuarios                                                |
-| Datos de entrada           | Nombre, Contraseña                                              |
+| Datos de entrada           | Usuario, Contraseña                                              |
 | Datos de salida            | Pantalla Principal                                              |
 | Actor                      | Usuarios                                    |
 | Pre Condición              | N/A                                                             |
 | Post Condición             | Si es correcta la información ingresara a la pantalla principal |
 | Mockup                     | [![image.png](https://i.postimg.cc/mZmvZCf6/image.png)](https://postimg.cc/QVW40BMp) |
 
-
 ### CU02
+| Campo            | Información                                                   |
+|------------------|---------------------------------------------------------------|
+| Autor            | Mateo González                                  |
+| Nombre           | Registros de los Usuarios                          |
+| Datos de entrada | Datos como Nombre Completo, Usuario, Contraseña y su confirmación de los usuarios.|                                                      
+| Datos de salida  | N/A |    
+| Actor            | Usuarios                                                           |
+| Pre Condición    | Que los usuario no se encuentren registrados          |
+| Post Condición   | Se guarda en una base de datos|
+| Mockup           | [![image.png](https://i.postimg.cc/VNPrLcqx/image.png)](https://postimg.cc/k2wXfzhs)| 
+
+### CU03
 | Campo            | Información                                                   |
 |------------------|---------------------------------------------------------------|
 | Autor            | Mateo González                                  |
 | Nombre           | Mostrar los jugadores                            |
 | Datos de entrada | N/A                                                           |
-| Datos de salida  | Tabla con nombré, altura, año desde que inicio en NBA , año desde que finalizo en NBA, número de anotaciones, numero de camiseta, club, estado del jugador en la base de datos |    
-| Actor            | N/A                                                           |
+| Datos de salida  |  |    
+| Actor            | Usuario                                                          |
 | Pre Condición    | Que los jugadores estén cargados en la base de datos          |
 | Post Condición   | Se mostraran los jugadores de la base de datos |
-| Mockup           | [![image.png](https://i.postimg.cc/CxCgp4kB/image.png)](https://postimg.cc/fVbFxmHD)|                                          |
+| Mockup           | [![image.png](https://i.postimg.cc/Xq8VcTmz/image.png)](https://postimg.cc/0KzR9H8Y)|                                          |
 
-### CU03
+### CU04
 | Campo            | Información                                |
 |------------------|--------------------------------------------|
 | Autor            | Mateo González                 |
@@ -49,21 +59,21 @@ Caso de Uso
 | Actor            |usuario                             |
 | Pre Condición    | Que el elemento no este                    |
 | Post Condición   | Se  añade un nuevo jugador  |
-| Mockup           | [![image.png](https://i.postimg.cc/k58njtvw/image.png)](https://postimg.cc/f3znyyF0)      |
+| Mockup           |[![image.png](https://i.postimg.cc/yxJPFHDV/image.png)](https://postimg.cc/7Jk0kj1c)     |
 
-### CU04
+### CU05
 | Campo            | Información                                |
 |------------------|--------------------------------------------|
 | Autor            | Mateo González                 |
 | Nombre           | Editar  jugadores en la lista jugadores        |
-| Datos de entrada | nombré, altura, año desde que inicio en NBA , año desde que finalizo en NBA, número de anotaciones, numero de camiseta en la base de datos  |             
+| Datos de entrada | nombré, altura, año desde que inicio en NBA , año desde que finalizo en NBA, número de anotaciones, numero de camiseta, club, estado del jugador en la base de datos  |             
 | Datos de salida  | Datos modificados        |
-| Actor            | Administrador                              |
+| Actor            | Usuario                             |
 | Pre Condición    | Que el jugador este en la lista                |
 | Post Condición   | Se edito el jugador  |
-| Mockup           |  [![image.png](https://i.postimg.cc/C5TxhxPm/image.png)](https://postimg.cc/phCHkRtF)           |
+| Mockup           |  [![image.png](https://i.postimg.cc/prXd7WfH/image.png)](https://postimg.cc/HcRH8CvZ)         |
 
-### CU05
+### CU06
 | Campo            | Información                                |
 |------------------|--------------------------------------------|
 | Autor            | Mateo González                 |
