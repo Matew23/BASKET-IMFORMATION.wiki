@@ -1,2 +1,2 @@
 ## Diagrama de Clases
-[![image.png](https://i.postimg.cc/MZY9dKny/image.png)](https://postimg.cc/vDc7myLB)
+[![image.png]([![Diagrama-de-Clases-1.png](https://i.postimg.cc/K8hLg27D/Diagrama-de-Clases-1.png)](https://postimg.cc/hfMhHN5X))
