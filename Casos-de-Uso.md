@@ -2,6 +2,7 @@ Caso de Uso
 | Caso de uso | Descripción Corta                                                                                     | Prioridad |
 |-------------|--------------------------------------------------------------------------------------------------|-----------|
 | [CU01](https://github.com/Matew23/BASKET-IMFORMATION/wiki/Casos-de-Uso#cu01)        | Confirmar el ingreso de usuarios                                    | Media     |
+
 | [CU02](https://github.com/Matew23/BASKET-IMFORMATION/wiki/Casos-de-Uso#cu09)        |La aplicación debe tener una opción de registro de los usuarios.                                                | Alto      |	
 | [CU03](https://github.com/Matew23/BASKET-IMFORMATION/wiki/Casos-de-Uso#cu02)        | Mostrar datos de  nombré, altura, año desde que inicio en NBA , año desde que finalizo en NBA, número de anotaciones, numero de camiseta, club, estado del jugador en la base de datos| Alto     |
 | [CU04](https://github.com/Matew23/BASKET-IMFORMATION/wiki/Casos-de-Uso#cu03)        | Añadir jugadores nuevos en la lista jugadores                                                           | Alto      |
