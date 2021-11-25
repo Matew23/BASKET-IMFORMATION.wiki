@@ -85,41 +85,7 @@ Caso de Uso
 | Post Condición   | Se creo un nuevo añade un nuevo jugador  |
 | Mockup           | [![image.png](https://i.postimg.cc/gcQ91cqH/image.png)](https://postimg.cc/rz1YrkHD)         |
 
-### CU06
-| Campo            | Información                                |
-|------------------|--------------------------------------------|
-| Autor            | Mateo González                 |
-| Nombre           | Advertir cuando se desea añadir un jugador y este ya excita con el mensaje "Jugador Existente"          |
-| Datos de entrada | nombré, altura, año desde que inicio en NBA , año desde que finalizo en NBA, número de anotaciones, numero de camiseta en la base de datos|                           
-| Datos de salida  | Se añade jugador         |
-| Actor            | Administrador                              |
-| Pre Condición    | Que el elemento no este                    |
-| Post Condición   | Se creo un nuevo añade un nuevo jugador  |
-| Mockup                     |   [![image.png](https://i.postimg.cc/DZHt47ND/image.png)](https://postimg.cc/2bdHPNrF)             |
 
-### CU07
-| Campo            | Información                                |
-|------------------|--------------------------------------------|
-| Autor            | Mateo González                 |
-| Nombre           | Poder hacer cambios de jugadores de un club a otro        |
-| Datos de entrada | nombré, altura, año desde que inicio en NBA , año desde que finalizo en NBA, número de anotaciones, numero de camiseta en la base de datos                           |
-| Datos de salida  | jugador cambia de club         |
-| Actor            | Administrador                              |
-| Pre Condición    | Que el jugador estuviera en un club                                                                                                   
-| Post Condición   | Que el jugador llegue a nuevo un club   |
-| Mockup                     |   [![image.png](https://i.postimg.cc/HLy6VbQw/image.png)](https://postimg.cc/7Cq3RGth)             |
-
-### CU08
-| Campo            | Información                                |
-|------------------|--------------------------------------------|
-| Autor            | Mateo González                 |
-| Nombre           | La aplicación debe tener una barra de búsqueda para encontrar el jugador por medio del nombre.|        
-| Datos de entrada | nombre                           |
-| Datos de salida  | Busca al jugador          |
-| Actor            | Administrador                              |
-| Pre Condición    | Que el jugador este en la lista de jugadores|
-| Post Condición   | se encuentra el jugador  |
-| Mockup                     |  [![image.png](https://i.postimg.cc/qqRnCd9P/image.png)](https://postimg.cc/qhPg9WBw)              |
 
 ## Diagramas de Caso de Uso
 [![image.png](https://i.postimg.cc/tJM5xPsY/image.png)](https://postimg.cc/LgjLdJBp)
