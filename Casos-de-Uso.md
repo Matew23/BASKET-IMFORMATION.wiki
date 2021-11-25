@@ -111,4 +111,4 @@ Caso de Uso
 | Mockup                     |  [![image.png](https://i.postimg.cc/qqRnCd9P/image.png)](https://postimg.cc/qhPg9WBw)              |
 
 ## Diagramas de Caso de Uso
-[![image.png](https://i.postimg.cc/KzZD7vjj/image.png)](https://postimg.cc/KKHTxbnh)
+[![image.png](https://i.postimg.cc/tJM5xPsY/image.png)](https://postimg.cc/LgjLdJBp)
