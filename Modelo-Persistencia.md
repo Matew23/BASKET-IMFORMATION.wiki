@@ -4,6 +4,6 @@
 ## Definición 
 | | Elementos| 
 |-|-|
-| Tabla | Jugador |
+| Tabla | nbas|
 | Tipo de persistencia | Base de datos |
 | Motor | MySQL Workbench |
