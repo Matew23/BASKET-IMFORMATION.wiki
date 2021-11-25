@@ -77,13 +77,13 @@ Caso de Uso
 | Campo            | Información                                |
 |------------------|--------------------------------------------|
 | Autor            | Mateo González                 |
-| Nombre           | Deshabilitar jugadores en la lista jugadores          |
+| Nombre           | Eliminar jugadores en la lista jugadores          |
 | Datos de entrada | nombre, altura, edad, año desde que esta en el club , número de anotaciones, numero de camiseta en la base de datos                         
 | Datos de salida  |          |
 | Actor            | Administrador                              |
 | Pre Condición    | Que el jugador este                       |
 | Post Condición   | Se creo un nuevo añade un nuevo jugador  |
-| Mockup                     |     [![image.png](https://i.postimg.cc/d1204SK5/image.png)](https://postimg.cc/qh707wqK)           |
+| Mockup           | [![image.png](https://i.postimg.cc/gcQ91cqH/image.png)](https://postimg.cc/rz1YrkHD)         |
 
 ### CU06
 | Campo            | Información                                |
